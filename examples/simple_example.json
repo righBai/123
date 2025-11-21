@@ -1,0 +1,63 @@
+{
+  "title": "简单示例演示",
+  "subtitle": "使用 Python 生成 PPT",
+  "author": "PPT Generator",
+  "slides": [
+    {
+      "layout": "title_slide"
+    },
+    {
+      "layout": "title_and_content",
+      "title": "欢迎",
+      "bullets": [
+        "这是一个自动生成的演示文稿",
+        "使用 Python 和 python-pptx 库创建",
+        "可以轻松定制和扩展"
+      ]
+    },
+    {
+      "layout": "section_header",
+      "title": "功能介绍",
+      "subtitle": "看看我们能做什么"
+    },
+    {
+      "layout": "title_and_content",
+      "title": "主要特性",
+      "bullets": [
+        "支持多种布局类型",
+        "JSON 配置简单易用",
+        "命令行快速生成",
+        "完全可定制化"
+      ]
+    },
+    {
+      "layout": "two_content",
+      "title": "优势对比",
+      "left_bullets": [
+        "传统方式：手动创建耗时",
+        "传统方式：重复工作多",
+        "传统方式：难以批量生成"
+      ],
+      "right_bullets": [
+        "自动化：快速生成",
+        "自动化：模板可复用",
+        "自动化：支持批量处理"
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "用户评价",
+      "quote": "这个工具让我们的报告生成效率提升了 10 倍",
+      "attribution": "满意的用户"
+    },
+    {
+      "layout": "title_and_content",
+      "title": "谢谢！",
+      "bullets": [
+        "感谢使用本工具",
+        "欢迎反馈建议",
+        "期待与您的下次合作"
+      ]
+    }
+  ]
+}

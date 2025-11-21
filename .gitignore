@@ -1,0 +1,25 @@
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.env
+.env*/
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Editors and OS artifacts
+.DS_Store
+.idea/
+.vscode/
+
+# Generated presentations and reports
+output/

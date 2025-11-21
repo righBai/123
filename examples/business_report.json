@@ -1,0 +1,64 @@
+{
+  "title": "季度业务汇报",
+  "subtitle": "2024 Q4 总结与规划",
+  "author": "业务部门",
+  "slides": [
+    {
+      "layout": "title_slide"
+    },
+    {
+      "layout": "section_header",
+      "title": "本季度成果回顾",
+      "subtitle": "主要指标与里程碑"
+    },
+    {
+      "layout": "title_and_content",
+      "title": "关键成果",
+      "bullets": [
+        "完成年度营收目标 120%",
+        "客户满意度提升至 92%",
+        "成功拓展 3 个新市场",
+        "产品线扩充至 15 个 SKU"
+      ]
+    },
+    {
+      "layout": "two_content",
+      "title": "优势与挑战",
+      "left_title": "核心优势",
+      "left_bullets": [
+        "技术创新能力强",
+        "团队执行力高",
+        "市场响应速度快",
+        "客户忠诚度高"
+      ],
+      "right_title": "面临挑战",
+      "right_bullets": [
+        "市场竞争加剧",
+        "成本压力上升",
+        "人才储备不足",
+        "国际化经验欠缺"
+      ]
+    },
+    {
+      "layout": "section_header",
+      "title": "下季度规划",
+      "subtitle": "战略目标与行动计划"
+    },
+    {
+      "layout": "title_and_content",
+      "title": "战略重点",
+      "bullets": [
+        "加大研发投入，保持技术领先地位",
+        "优化供应链，降低运营成本 15%",
+        "启动人才培养计划，储备核心人才",
+        "探索海外市场，完成首个国际项目"
+      ]
+    },
+    {
+      "layout": "quote",
+      "title": "团队愿景",
+      "quote": "以客户价值为中心，持续创新，成为行业标杆",
+      "attribution": "CEO 致辞"
+    }
+  ]
+}
